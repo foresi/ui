@@ -6,13 +6,15 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Ui;
+namespace Foresi\Ui\Contract\Format;
 
 /**
  * The size of a file in words a person reads at a glance, as a file list
  * shows it: bytes below a kilobyte, else one decimal place in the number
  * format of the language ("1,2 MB" in Czech, "1.2 MB" in English). A
  * kilobyte is 1 024 bytes, as in the upload limit of 50 MB.
+ *
+ * Since module API 4.0.
  */
 final class FileSize
 {
